@@ -213,7 +213,7 @@
             "open_issues": 2,
             "owner": "m0nad",
             "repo": "Diamorphine",
-            "stars": 2506,
+            "stars": 2507,
             "topics": [
               "advanced-persistent-threat",
               "backdoor",
@@ -417,7 +417,7 @@
             "open_issues": 7,
             "owner": "carloslack",
             "repo": "KoviD",
-            "stars": 669,
+            "stars": 670,
             "topics": [
               "assembly",
               "backdoor",
@@ -1244,7 +1244,7 @@
             "open_issues": 249,
             "owner": "CISOfy",
             "repo": "lynis",
-            "stars": 16858,
+            "stars": 16859,
             "topics": [
               "auditing",
               "compliance",
@@ -1303,7 +1303,7 @@
             "id": 12901559,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-19T19:23:24Z",
+            "last_commit": "2026-11-28T23:08:48Z",
             "open_issues": 39,
             "owner": "ossec",
             "repo": "ossec-hids",
@@ -1405,7 +1405,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:42:35.459Z",
+    "last_updated": "2026-11-29T08:22:23.850Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome-linux-rootkits",
@@ -1414,7 +1414,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-02-15T02:29:01Z",
-      "open_issues": 1,
+      "open_issues": 2,
       "owner": "milabs",
       "repo": "awesome-linux-rootkits",
       "stars": 2118,
